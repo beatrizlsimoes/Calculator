@@ -12,7 +12,6 @@ root.resizable(False, False)
 display = tk.Entry(root, font=("Arial", 24), borderwidth=5, relief="ridge", justify="right")
 display.pack(fill="both", ipadx=8, ipady=15, padx=10, pady=10)
 
-# Functions
 def click_button(value):
     display.insert(tk.END, value)
 
@@ -29,7 +28,6 @@ def calculate():
         display.delete(0, tk.END)
         display.insert(tk.END, "Error")
 
-# Button layout
 buttons = [
     ["7", "8", "9", "/"],
     ["4", "5", "6", "*"],
@@ -38,7 +36,6 @@ buttons = [
     ["(", ")", "^", "="]
 ]
 
-# Create buttons
 for row in buttons:
     frame = tk.Frame(root)
     frame.pack(expand=True, fill="both")
@@ -57,5 +54,4 @@ for row in buttons:
                             command=lambda b=button: click_button(b))
         btn.pack(side="left", expand=True, fill="both")
 
-# Run application
 root.mainloop()
